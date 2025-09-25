@@ -1,0 +1,4 @@
+\# This is the MIT licence
+
+\# Software is free to use but you must credit the author
+
